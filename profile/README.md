@@ -15,20 +15,20 @@
 
 ## About
 
-**MD Helper** ([`mdhelper`](https://github.com/mdhelper)) builds a fast, zero-server web workspace for writing, organizing, and exporting Markdown documents directly in your browser.
+**MD Helper** ([`mdhelper`](https://github.com/mdhelper)) builds a fast, zero-server web & desktop PWA workspace for writing, organizing, and exporting Markdown documents directly on your device.
 
-Everything runs **100% locally** in your browser storage with no account, no cloud lock-in, and zero build dependencies — installable as an offline **Progressive Web App (PWA)**.
+Everything runs **100% locally** — either in your browser storage (IndexedDB) or synced directly with a real folder on disk via the File System Access API — with no account, no cloud lock-in, and zero build dependencies.
 
 ---
 
 ## Key Features
 
-- **Four Editing Modes** — Switch seamlessly between **Edit**, **Split**, **Preview**, and **Pro (WYSIWYG)** with an interactive formatting toolbar, table grid picker, row/column controls, and callout/math/media popovers.
+- **Four Editing Modes** — Switch seamlessly between **Edit**, **Split**, **Preview**, and **Pro (WYSIWYG)** with an interactive formatting toolbar, table grid picker, row/column controls, callout/math/Mermaid/media editors, clipboard image paste optimization, and a canvas image editor (crop, rotate, flip, resize).
 - **Clean Markdown Table Paste** — Paste tables from Excel, Google Sheets, Word, or web pages directly into Pro mode and automatically convert them to clean GFM Markdown pipe tables (preserving alignment and inline formatting; keeping sanitized HTML only for merged cells).
-- **Rich Markdown Support** — GitHub Flavored Markdown, clickable task lists, GitHub Alerts (`NOTE`, `TIP`, `IMPORTANT`, `WARNING`, `CAUTION`), **Mermaid** diagrams, **KaTeX** LaTeX math, and syntax-highlighted code blocks.
-- **Nested Folders & Multi-Document Workspace** — Organize notes into unlimited nested folders with drag-and-drop, pinning, sorting, templates, live outline (TOC), global search, Find & Replace, and Trash with restore.
+- **Rich Markdown Support** — GitHub Flavored Markdown, clickable task lists, GitHub Alerts (`NOTE`, `TIP`, `IMPORTANT`, `WARNING`, `CAUTION`), **Mermaid** diagrams (with zoom lightbox & Pro editor), **KaTeX** LaTeX math, and syntax-highlighted code blocks.
+- **Nested Folders, Folder Import & Local Folder Sync** — Organize notes into unlimited nested folders with drag-and-drop, import folders into the browser workspace, or open a real local folder on disk to edit and save `.md` files directly; plus pinning, sorting, templates, live outline (TOC), global search, Find & Replace, and Trash with restore.
 - **Flexible Export & Backup** — Export to **Markdown (`.md`)**, **HTML**, **Word**, **PDF**, or bulk **ZIP** (preserving nested folder structure); copy formatted blocks/sections on hover; back up & restore as JSON.
-- **Offline PWA & Themes** — Installable PWA with **Light**, **Dark**, and **System** themes.
+- **Offline Desktop PWA & Themes** — Installable desktop PWA with `.md` file handler support, **Light**, **Dark**, and **System** themes, and English/Vietnamese UI.
 
 ---
 
